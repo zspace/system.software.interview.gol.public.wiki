@@ -42,5 +42,7 @@ We would love to read your resume (if you have one) and interview you, but befor
 Looking forward to reading your code...
 
 Please send submissions to System Software Team - <system.software.jobs@zspace.com>
+
 Leo Kuznetsov - Principle Engineer / Architect - <lkuznetsov@zspace.com>
+
 Robert Kalnins - Sr. Director of Software / Platform - <rkalnins@zspace.com>

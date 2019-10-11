@@ -39,10 +39,7 @@ We would love to read your resume (if you have one) and interview you, but befor
 
 * If we like what we see, we'll invite you to phone and face-to-face interviews, give you a chance to demo our platform, and show you around.
 
-Looking forward to reading your code...
-
-Leo Kuznetsov - Principle Engineer / Architect
-Robert Kalnins - Sr. Director of Software / Platform
-
-Please send submissions to System Software Team - <system.software.jobs@zspace.com>
-
+We looking forward to reading your code...
+ - Leo Kuznetsov - Principle Engineer / Architect
+ - Robert Kalnins - Sr. Director of Software / Platform
+ - System Software Team - <system.software.jobs@zspace.com>

@@ -29,15 +29,15 @@ As a part of our team, you'll assist in sustaining our existing products, as wel
 ### How to to Join Us
 We would love to read your resume (if you have one) and interview you, but before we spend our mutually valuable time, let's try this:
 
-* Have a look at this tiny example of how we like to write our code (<https://tinyurl.com/hashtable-c>). We nearly always work in C like this, and strive to produce work that is as straightforward as possible. We care about aesthetics, uniformity and syntactic safety.  But, we value simplicity and correctness above all. 
+* STEP 1: Have a look at this tiny example of how we like to write our code (<https://tinyurl.com/hashtable-c>). We nearly always work in C like this, and strive to produce work that is as straightforward as possible. We care about aesthetics, uniformity and syntactic safety.  But, we value simplicity and correctness above all. 
 
-* If you can tolerate our 1969 code style, are comfortable programming without frameworks and the bloat of third party libraries, enjoy debugging into everything, we would love to see your code.  Please provide any example(s) that make you proud (preferably in C).  We prefer sample code in the form of a git repo URL (or other equivalent VCS), but we'll also accept a zip archive if necessary.
+* STEP 2: If you can tolerate our 1969 code style, are comfortable programming without frameworks and the bloat of third party libraries, and enjoy debugging into everything, then we would love to see your code.  Please provide any example(s) that make you proud (preferably in C).  We encourage sample code in the form of a git repo URL (or other equivalent VCS), but we'll also accept a zip archive if necessary. Send links or attachments to the zSpace System Software Team <system.software.jobs@zspace.com>.
   
-* If we like your code, we will request that you complete a very short coding challenge based on Conway's Game of Life (<https://github.com/zspace/system.software.interview.gol.public/blob/master/GOL-trivial.md>)
+* STEP 3: If we like your approach to coding, we will request that you complete a very short coding challenge based on Conway's Game of Life (<https://github.com/zspace/system.software.interview.gol.public/blob/master/GOL-trivial.md>)
 
-* If that goes well we'll present you with a slightly longer challenge (we did it ourselves, too -- it took a few hours). At this point you can also send us your resume, we'll read it while you work on the exercise.
+* STEP 4: If that goes well we'll present you with a longer challenge (we did it ourselves, it should take a few hours). At this point you can also send us your resume, and we'll read it while you work on the exercise.
 
-* If we like what we see, we'll invite you to phone and face-to-face interviews, give you a chance to demo our platform, and show you around.
+* STEP 5: If we like what we see, we'll invite you to phone and face-to-face interviews, give you a chance to demo our platform, and show you around.
 
 We look forward to reading your code:
 
